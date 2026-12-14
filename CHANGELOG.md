@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-14)
+
+- README: install with `npm install @dotclone/node`.
+- First release published automatically from GitHub, with npm provenance.
+
 ## 0.1.0 (2026-12-14)
 
 First beta.

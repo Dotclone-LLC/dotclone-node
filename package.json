@@ -1,6 +1,6 @@
 {
   "name": "@dotclone/node",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official Node.js / TypeScript library for the Dotclone API: AI voice and chat agents, calls, campaigns, text to speech and voice cloning.",
   "license": "MIT",
   "author": "Dotclone",
