@@ -7,13 +7,9 @@ AI voice and chat agents, phone calls, campaigns, text to speech and voice cloni
 
 ## Install
 
-The package is not on npm yet. Install the beta from GitHub:
-
 ```sh
-npm install github:Dotclone-LLC/dotclone-node
+npm install @dotclone/node
 ```
-
-Once it is published, this will be `npm install @dotclone/node`.
 
 Node.js 18 or newer. No dependencies: it uses the `fetch` built into Node.js.
 
