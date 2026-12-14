@@ -1,0 +1,51 @@
+{
+  "name": "@dotclone/node",
+  "version": "0.1.0",
+  "description": "Official Node.js / TypeScript library for the Dotclone API: AI voice and chat agents, calls, campaigns, text to speech and voice cloning.",
+  "license": "MIT",
+  "author": "Dotclone",
+  "homepage": "https://dotclone.com/pages/sdks/index.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dotclone-LLC/dotclone-node.git"
+  },
+  "bugs": "https://github.com/Dotclone-LLC/dotclone-node/issues",
+  "keywords": ["dotclone", "voice ai", "ai agent", "phone calls", "text to speech", "voice cloning", "chatbot"],
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test",
+    "prepare": "node scripts/build.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.6.0"
+  }
+}
